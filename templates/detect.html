@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Steer AI - Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Safe Steer AI - Detection</h1>
+    </header>
+    <main>
+        <section class="detection">
+            <div class="camera-container">
+                <video id="video" autoplay></video>
+                <canvas id="canvas" style="display:none;"></canvas>
+            </div>
+            <div class="results">
+                <h3>Current State: <span id="state">Initializing...</span></h3>
+                <div class="progress-bar">
+                    <div class="progress" id="confidence-bar"></div>
+                </div>
+                <p>Confidence: <span id="confidence">0%</span></p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-label">Alert Count:</span>
+                        <span id="alert-count">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Drowsy Count:</span>
+                        <span id="drowsy-count">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Session Time:</span>
+                        <span id="session-time">00:00</span>
+                    </div>
+                </div>
+            </div>
+            <div id="alert" class="alert" style="display:none;">
+                <p>⚠️ Drowsiness Detected! Please take a break.</p>
+            </div>
+        </section>
+        <nav>
+            <a href="/" class="btn">Home</a>
+            <a href="/history" class="btn">View History</a>
+        </nav>
+    </main>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <!-- Audio alert will be played programmatically -->
+</body>
+</html>

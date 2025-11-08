@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Steer AI - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Safe Steer AI</h1>
+        <p>Driver Drowsiness Detection System</p>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Welcome to Safe Steer AI</h2>
+            <p>This system uses advanced AI to detect driver drowsiness and unsafe driving behavior in real-time. Stay safe on the road with our intelligent monitoring system.</p>
+            <div class="features">
+                <div class="feature">
+                    <h3>🚗 Real-time Detection</h3>
+                    <p>Continuous monitoring using your webcam</p>
+                </div>
+                <div class="feature">
+                    <h3>📊 Smart Analytics</h3>
+                    <p>Confidence scores and prediction history</p>
+                </div>
+                <div class="feature">
+                    <h3>🔔 Instant Alerts</h3>
+                    <p>Audio and visual warnings for drowsiness</p>
+                </div>
+                <div class="feature">
+                    <h3>📈 Progress Tracking</h3>
+                    <p>View your detection history and patterns</p>
+                </div>
+            </div>
+            <a href="/detect" class="btn">Start Detection</a>
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe Steer AI - History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Safe Steer AI - Detection History</h1>
+    </header>
+    <main>
+        <section class="history">
+            <div class="history-controls">
+                <button id="refresh-btn" class="btn">Refresh Data</button>
+                <button id="clear-btn" class="btn" style="background-color: #e74c3c;">Clear History</button>
+            </div>
+            <div class="summary">
+                <h3>Session Summary</h3>
+                <div class="summary-stats">
+                    <div class="summary-stat">
+                        <span class="summary-label">Total Detections:</span>
+                        <span id="total-detections">0</span>
+                    </div>
+                    <div class="summary-stat">
+                        <span class="summary-label">Alert Percentage:</span>
+                        <span id="alert-percentage">0%</span>
+                    </div>
+                    <div class="summary-stat">
+                        <span class="summary-label">Drowsy Percentage:</span>
+                        <span id="drowsy-percentage">0%</span>
+                    </div>
+                </div>
+            </div>
+            <table id="history-table">
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>State</th>
+                        <th>Confidence</th>
+                    </tr>
+                </thead>
+                <tbody id="history-body">
+                    <!-- Data will be loaded here -->
+                </tbody>
+            </table>
+        </section>
+        <nav>
+            <a href="/" class="btn">Home</a>
+            <a href="/detect" class="btn">Back to Detection</a>
+        </nav>
+    </main>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
